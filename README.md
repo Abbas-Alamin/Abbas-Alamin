@@ -46,7 +46,7 @@ An end-to-end repository featuring enterprise containerization workflows, image 
 Modular Shell scripting solutions for Linux administration, system health monitoring, and automated deployment tasks.
 * **System Automation:** Built idempotent and reliable bash tools with robust error handling and execution logging.
 
-### 🔄 [CI/CD Pipelines](https://github.com/abbas-alamin/cd-cd-pipelines)
+### 🔄 [CI/CD Pipelines](https://github.com/Abbas-Alamin/CI-CD-Pipelines)
 Hands-on CI/CD implementations demonstrating automated Docker image builds, Docker Hub publishing, and Kubernetes application deployment using GitHub Actions, Jenkins, and Argo CD..
 
 ---
