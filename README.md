@@ -1,7 +1,8 @@
-# 👋 Hi, I'm a DevOps & Cloud Infrastructure Engineer
+# 👋 Hi, I'm Abbas Alamin
+🚀 Junior DevOps & Cloud Engineer | Infrastructure Automation | CI/CD | Kubernetes | AWS
 
 ## 📌 About Me
-A result-oriented and disciplined **DevOps & Cloud Engineer** passionate about automating infrastructure, optimizing system engines, and building high-availability cluster environments. I specialize in turning complex infrastructure setups into clean, scalable, and secure **Infrastructure as Code (IaC)** and **container orchestration** pipelines.
+I have hands-on experience building **CI/CD pipelines**, automating infrastructure with **Ansible** and **Terraform**, containerizing applications with **Docker**, and deploying workloads to **Kubernetes**.
 
 * 🌐 **Core Focus:** Configuration Management, System Auditing, and Cloud Architecture, Enterprise Container Orchestration, System Automation, Infrastructure as Code (IaC), and Security Hardening.
 * ⚡ **Philosophy:**  Infrastructure should be reproducible, secure by design, and optimized for high-availability production environments.
@@ -12,10 +13,14 @@ A result-oriented and disciplined **DevOps & Cloud Engineer** passionate about a
 
 | Category | Tools & Technologies |
 | :--- | :--- |
-| **Containerization & K8s** | Docker, Docker Compose, Multi-Stage Builds, Kubernetes (CKA Path), kubectl |
-| **Automation & IaC** | Ansible, Ansible Navigator, Ansible Vault, Bash Scripting, Linux Automation |
-| **Operating Systems** | Red Hat Enterprise Linux (RHEL), Enterprise Linux Hardening |
-| **Cloud & CI/CD** | AWS , Git, GitHub Architecture |
+| Operating Systems|	Linux, RHEL, Bash |
+| Version Control	|Git, GitHub|
+| Containers	| Docker, Docker Compose | 
+| Orchestration	| Kubernetes, kubectl |
+| CI/CD	| Jenkins, GitHub Actions, Argo CD |
+| Infrastructure as Code	| Terraform, Ansible |
+| Cloud	| AWS |
+| Monitoring |	Prometheus, Grafana |
 
 ---
 
@@ -41,6 +46,8 @@ An end-to-end repository featuring enterprise containerization workflows, image 
 Modular Shell scripting solutions for Linux administration, system health monitoring, and automated deployment tasks.
 * **System Automation:** Built idempotent and reliable bash tools with robust error handling and execution logging.
 
+### 🔄 [CI/CD Pipelines](https://github.com/abbas-alamin/cd-cd-pipelines)
+Hands-on CI/CD implementations demonstrating automated Docker image builds, Docker Hub publishing, and Kubernetes application deployment using GitHub Actions, Jenkins, and Argo CD..
 
 ---
 
@@ -55,6 +62,6 @@ Modular Shell scripting solutions for Linux administration, system health monito
 ---
 
 ## 📫 Connect with Me
- 💬 Ask me about: **Kubernetes, Docker, Ansible, Linux Administration, and Bash Automation**
+ 💬 Ask me about: Linux, Docker, Kubernetes, CI/CD, Ansible, Terraform, and Cloud Infrastructure.
 
  ⚡ Fun Fact: "The cleanest infrastructure is automated, containerized, and secure by default."
